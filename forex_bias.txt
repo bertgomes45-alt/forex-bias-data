@@ -1,33 +1,44 @@
-Here is the medium-term directional bias analysis for the 31 specified forex pairs, formatted for direct use in an EA configuration file:
+Here is the medium-term (1–3 month) directional bias analysis for the 31 requested pair configurations based on central bank monetary policy divergence, macro fundamentals, and structural trend outlooks:
+
+### Key Fundamental Drivers:
+* **USD:** Neutral to moderately supported via resilient US growth relative to other G10 economies, despite ongoing Fed rate cuts.
+* **JPY:** Strong Bullish bias across all crosses due to Bank of Japan (BoJ) normalization/hikes and carry-trade unwinding.
+* **AUD:** Relatively Bullish due to a hawkish Reserve Bank of Australia (RBA) delaying rate cuts.
+* **NZD & CAD:** Weak/Bearish due to aggressive rate-cutting cycles by the RBNZ and Bank of Canada (BoC).
+* **EUR:** Moderately weak due to sluggish eurozone growth and ECB easing.
+
+---
+
+### EA Configuration Output:
 
 EURUSD, Bearish
 GBPUSD, Neutral
-USDJPY, Bullish
-AUDUSD, Bearish
+USDJPY, Bearish
+AUDUSD, Neutral
 USDCAD, Bullish
 NZDUSD, Bearish
 USDCHF, Bullish
 EURGBP, Bearish
-EURJPY, Bullish
-EURAUD, Neutral
+EURJPY, Bearish
+EURAUD, Bearish
 EURNZD, Bullish
 EURCAD, Neutral
-EURCHF, Bullish
-GBPJPY, Bullish
-GBPAUD, Bullish
+EURCHF, Neutral
+GBPJPY, Bearish
+GBPAUD, Neutral
 GBPNZD, Bullish
 GBPCAD, Bullish
 GBPCHF, Bullish
-AUDJPY, Bullish
-AUDNZD, Neutral
-AUDCAD, Neutral
+AUDJPY, Bearish
+AUDNZD, Bullish
+AUDCAD, Bullish
 AUDCHF, Bullish
-NZDJPY, Bullish
+NZDJPY, Bearish
 NZDCAD, Bearish
-NZDCHF, Bullish
-CADJPY, Bullish
-CADCHF, Bullish
-CHFJPY, Bullish
-EURAUD, Neutral
-GBPAUD, Bullish
-AUDNZD, Neutral
+NZDCHF, Bearish
+CADJPY, Bearish
+CADCHF, Bearish
+CHFJPY, Bearish
+EURAUD, Bearish
+GBPAUD, Neutral
+AUDNZD, Bullish
