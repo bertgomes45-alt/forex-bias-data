@@ -1,18 +1,20 @@
+Here is the medium-term directional bias breakdown formatted as `PAIR, Bias` for easy integration into your EA configuration file:
+
 EURUSD, Neutral
 GBPUSD, Bullish
-USDJPY, Neutral
-AUDUSD, Bullish
-USDCAD, Bearish
-NZDUSD, Neutral
-USDCHF, Bearish
+USDJPY, Bullish
+AUDUSD, Neutral
+USDCAD, Bullish
+NZDUSD, Bearish
+USDCHF, Bullish
 EURGBP, Bearish
 EURJPY, Bullish
 EURAUD, Bearish
 EURNZD, Bullish
-EURCAD, Neutral
-EURCHF, Neutral
+EURCAD, Bullish
+EURCHF, Bullish
 GBPJPY, Bullish
-GBPAUD, Neutral
+GBPAUD, Bullish
 GBPNZD, Bullish
 GBPCAD, Bullish
 GBPCHF, Bullish
@@ -20,12 +22,12 @@ AUDJPY, Bullish
 AUDNZD, Bullish
 AUDCAD, Bullish
 AUDCHF, Bullish
-NZDJPY, Neutral
-NZDCAD, Bearish
-NZDCHF, Bearish
+NZDJPY, Bullish
+NZDCAD, Neutral
+NZDCHF, Bullish
 CADJPY, Bullish
-CADCHF, Bearish
+CADCHF, Bullish
 CHFJPY, Bullish
 EURAUD, Bearish
-GBPAUD, Neutral
+GBPAUD, Bullish
 AUDNZD, Bullish
