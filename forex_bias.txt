@@ -1,33 +1,40 @@
-Here is the medium-term directional bias breakdown for the 31 forex pairs, formatted cleanly for EA configuration mapping:
+Here is the medium-term directional bias breakdown for the exact list of 31 pairs provided, formatted specifically for EA configuration parsing (`PAIR, Bias`).
 
-EURUSD, Neutral
-GBPUSD, Bullish
+```text
+EURUSD, Bearish
+GBPUSD, Bearish
 USDJPY, Bullish
-AUDUSD, Bullish
-USDCAD, Bearish
+AUDUSD, Bearish
+USDCAD, Bullish
 NZDUSD, Bearish
-USDCHF, Bearish
-EURGBP, Bearish
+USDCHF, Bullish
+EURGBP, Neutral
 EURJPY, Bullish
-EURAUD, Bearish
+EURAUD, Bullish
 EURNZD, Bullish
 EURCAD, Neutral
-EURCHF, Neutral
+EURCHF, Bullish
 GBPJPY, Bullish
-GBPAUD, Neutral
+GBPAUD, Bullish
 GBPNZD, Bullish
 GBPCAD, Bullish
 GBPCHF, Bullish
 AUDJPY, Bullish
 AUDNZD, Bullish
-AUDCAD, Bullish
+AUDCAD, Neutral
 AUDCHF, Bullish
-NZDJPY, Neutral
+NZDJPY, Bullish
 NZDCAD, Bearish
-NZDCHF, Bearish
+NZDCHF, Neutral
 CADJPY, Bullish
-CADCHF, Neutral
-CHFJPY, Bullish
-EURAUD, Bearish
-GBPAUD, Neutral
+CADCHF, Bullish
+CHFJPY, Neutral
+EURAUD, Bullish
+GBPAUD, Bullish
 AUDNZD, Bullish
+```
+
+### Macroeconomic Bias Summary:
+* **USD & JPY Crosses:** USD strength and persistent structural JPY weakness maintain **Bullish** trends on all JPY pairs (e.g., USDJPY, EURJPY, GBPJPY) and **Bearish** bias on USD majors (EURUSD, GBPUSD, AUDUSD, NZDUSD).
+* **CHF Crosses:** The Swiss National Bank's dovish monetary policy stance creates consistent **Bullish** biases on XXXCHF pairs as the Franc underperforms.
+* **Commodity Currencies (AUD, NZD, CAD):** Relative dovishness from the RBNZ places NZD in a weaker medium-term position relative to AUD and CAD.
