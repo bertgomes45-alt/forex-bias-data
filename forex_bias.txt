@@ -1,6 +1,5 @@
-Here is the medium-term directional bias configuration for the exact 31 pairs requested, formatted for EA configuration mapping:
+Here is the medium-term directional bias breakdown for the 31 specified forex pairs, formatted as `PAIR, Bias` for direct use in EA configuration files:
 
-```csv
 EURUSD, Bearish
 GBPUSD, Neutral
 USDJPY, Bullish
@@ -20,16 +19,15 @@ GBPNZD, Bullish
 GBPCAD, Bullish
 GBPCHF, Bullish
 AUDJPY, Bullish
-AUDNZD, Bullish
+AUDNZD, Neutral
 AUDCAD, Neutral
 AUDCHF, Bullish
-NZDJPY, Neutral
+NZDJPY, Bullish
 NZDCAD, Bearish
-NZDCHF, Neutral
+NZDCHF, Bullish
 CADJPY, Bullish
 CADCHF, Bullish
-CHFJPY, Neutral
+CHFJPY, Bullish
 EURAUD, Bullish
 GBPAUD, Bullish
-AUDNZD, Bullish
-```
+AUDNZD, Neutral
