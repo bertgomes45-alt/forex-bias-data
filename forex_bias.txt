@@ -1,31 +1,35 @@
+Here is the medium-term directional bias configuration for the exact 31 pairs requested, formatted for EA configuration mapping:
+
+```csv
 EURUSD, Bearish
-GBPUSD, Bullish
-USDJPY, Bearish
-AUDUSD, Bullish
+GBPUSD, Neutral
+USDJPY, Bullish
+AUDUSD, Bearish
 USDCAD, Bullish
 NZDUSD, Bearish
 USDCHF, Bullish
 EURGBP, Bearish
-EURJPY, Bearish
-EURAUD, Bearish
+EURJPY, Bullish
+EURAUD, Bullish
 EURNZD, Bullish
 EURCAD, Neutral
-EURCHF, Neutral
-GBPJPY, Neutral
-GBPAUD, Neutral
+EURCHF, Bullish
+GBPJPY, Bullish
+GBPAUD, Bullish
 GBPNZD, Bullish
 GBPCAD, Bullish
 GBPCHF, Bullish
-AUDJPY, Neutral
+AUDJPY, Bullish
 AUDNZD, Bullish
-AUDCAD, Bullish
+AUDCAD, Neutral
 AUDCHF, Bullish
-NZDJPY, Bearish
+NZDJPY, Neutral
 NZDCAD, Bearish
-NZDCHF, Bearish
-CADJPY, Bearish
+NZDCHF, Neutral
+CADJPY, Bullish
 CADCHF, Bullish
-CHFJPY, Bearish
-EURAUD, Bearish
-GBPAUD, Neutral
+CHFJPY, Neutral
+EURAUD, Bullish
+GBPAUD, Bullish
 AUDNZD, Bullish
+```
