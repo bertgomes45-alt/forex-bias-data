@@ -1,5 +1,3 @@
-Here is the medium-term directional bias analysis for the requested 31 pair configurations (based on current macro fundamentals, interest rate differentials, and weekly/daily trend structure):
-
 EURUSD, Bearish
 GBPUSD, Neutral
 USDJPY, Bullish
@@ -9,25 +7,25 @@ NZDUSD, Bearish
 USDCHF, Bullish
 EURGBP, Bearish
 EURJPY, Bullish
-EURAUD, Neutral
+EURAUD, Bullish
 EURNZD, Bullish
-EURCAD, Bearish
-EURCHF, Neutral
+EURCAD, Neutral
+EURCHF, Bullish
 GBPJPY, Bullish
 GBPAUD, Bullish
 GBPNZD, Bullish
 GBPCAD, Bullish
 GBPCHF, Bullish
 AUDJPY, Bullish
-AUDNZD, Bullish
-AUDCAD, Neutral
+AUDNZD, Neutral
+AUDCAD, Bearish
 AUDCHF, Neutral
-NZDJPY, Neutral
+NZDJPY, Bullish
 NZDCAD, Bearish
 NZDCHF, Bearish
 CADJPY, Bullish
 CADCHF, Bullish
 CHFJPY, Bullish
-EURAUD, Neutral
+EURAUD, Bullish
 GBPAUD, Bullish
-AUDNZD, Bullish
+AUDNZD, Neutral
