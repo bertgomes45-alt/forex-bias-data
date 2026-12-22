@@ -1,5 +1,6 @@
-EURUSD, Neutral
-GBPUSD, Bullish
+```text
+EURUSD, Bearish
+GBPUSD, Neutral
 USDJPY, Bullish
 AUDUSD, Neutral
 USDCAD, Bullish
@@ -17,7 +18,7 @@ GBPNZD, Bullish
 GBPCAD, Bullish
 GBPCHF, Bullish
 AUDJPY, Bullish
-AUDNZD, Neutral
+AUDNZD, Bullish
 AUDCAD, Neutral
 AUDCHF, Bullish
 NZDJPY, Bullish
@@ -28,4 +29,5 @@ CADCHF, Bullish
 CHFJPY, Bullish
 EURAUD, Neutral
 GBPAUD, Bullish
-AUDNZD, Neutral
+AUDNZD, Bullish
+```
