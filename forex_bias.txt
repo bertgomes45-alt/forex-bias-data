@@ -1,3 +1,5 @@
+Here is the medium-term directional bias breakdown for the specified 31 currency pairs, based on current central bank monetary policy divergence, rate differentials, and macro-trend analysis. 
+
 EURUSD, Bearish
 GBPUSD, Bearish
 USDJPY, Bullish
@@ -7,7 +9,7 @@ NZDUSD, Bearish
 USDCHF, Bullish
 EURGBP, Bearish
 EURJPY, Bullish
-EURAUD, Bearish
+EURAUD, Neutral
 EURNZD, Bullish
 EURCAD, Neutral
 EURCHF, Bullish
@@ -18,14 +20,14 @@ GBPCAD, Bullish
 GBPCHF, Bullish
 AUDJPY, Bullish
 AUDNZD, Bullish
-AUDCAD, Bullish
+AUDCAD, Neutral
 AUDCHF, Bullish
 NZDJPY, Bullish
-NZDCAD, Neutral
-NZDCHF, Bullish
+NZDCAD, Bearish
+NZDCHF, Neutral
 CADJPY, Bullish
 CADCHF, Bullish
 CHFJPY, Bullish
-EURAUD, Bearish
+EURAUD, Neutral
 GBPAUD, Bullish
 AUDNZD, Bullish
