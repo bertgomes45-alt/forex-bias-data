@@ -1,16 +1,15 @@
-Here is the medium-term directional bias analysis for the 31 requested FX pairs based on current macroeconomic trends, interest rate differentials, and price structure. 
+Here is the medium-term directional bias breakdown for the 31 specified forex pairs, formatted for direct integration into your EA configuration file:
 
-```text
 EURUSD, Bearish
 GBPUSD, Neutral
 USDJPY, Bullish
-AUDUSD, Bearish
+AUDUSD, Neutral
 USDCAD, Bullish
 NZDUSD, Bearish
 USDCHF, Bullish
 EURGBP, Bearish
 EURJPY, Bullish
-EURAUD, Bullish
+EURAUD, Bearish
 EURNZD, Bullish
 EURCAD, Neutral
 EURCHF, Bullish
@@ -20,22 +19,15 @@ GBPNZD, Bullish
 GBPCAD, Bullish
 GBPCHF, Bullish
 AUDJPY, Bullish
-AUDNZD, Neutral
-AUDCAD, Neutral
+AUDNZD, Bullish
+AUDCAD, Bullish
 AUDCHF, Bullish
-NZDJPY, Bullish
+NZDJPY, Neutral
 NZDCAD, Bearish
-NZDCHF, Bullish
+NZDCHF, Neutral
 CADJPY, Bullish
-CADCHF, Bullish
+CADCHF, Neutral
 CHFJPY, Bullish
-EURAUD, Bullish
+EURAUD, Bearish
 GBPAUD, Bullish
-AUDNZD, Neutral
-```
-
-### Key Analytical Drivers:
-* **USD Strength / Yield Spread:** US economic resilience and delayed rate cuts sustain a strong-to-neutral stance on USD across majors.
-* **JPY Weakness:** Despite minor BOJ intervention risks, carry-trade yield differentials keep all JPY crosses firmly in a medium-term **Bullish** trend.
-* **CHF Weakness:** Early dovish pivot by the SNB continues to press CHF pairs higher.
-* **GBP Outperformance vs. EUR/Commodities:** Sticky UK inflation keeps BOE higher for longer, favoring GBP relative to EUR, AUD, and NZD.
+AUDNZD, Bullish
