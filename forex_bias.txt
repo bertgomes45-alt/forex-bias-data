@@ -1,5 +1,10 @@
+Here is the medium-term directional bias analysis for the requested 31 pairs based on current macroeconomic fundamentals (central bank monetary policy divergence, rate differential outlooks, and medium-term structural trends).
+
+### EA Configuration Mapping (`PAIR, Bias`)
+
+```text
 EURUSD, Bearish
-GBPUSD, Neutral
+GBPUSD, Bearish
 USDJPY, Bullish
 AUDUSD, Bearish
 USDCAD, Bullish
@@ -7,10 +12,10 @@ NZDUSD, Bearish
 USDCHF, Bullish
 EURGBP, Bearish
 EURJPY, Bullish
-EURAUD, Bullish
+EURAUD, Bearish
 EURNZD, Bullish
 EURCAD, Neutral
-EURCHF, Bullish
+EURCHF, Neutral
 GBPJPY, Bullish
 GBPAUD, Bullish
 GBPNZD, Bullish
@@ -18,14 +23,25 @@ GBPCAD, Bullish
 GBPCHF, Bullish
 AUDJPY, Bullish
 AUDNZD, Bullish
-AUDCAD, Bearish
+AUDCAD, Bullish
 AUDCHF, Bullish
-NZDJPY, Bullish
+NZDJPY, Neutral
 NZDCAD, Bearish
-NZDCHF, Bullish
+NZDCHF, Neutral
 CADJPY, Bullish
-CADCHF, Bullish
+CADCHF, Neutral
 CHFJPY, Bullish
-EURAUD, Bullish
+EURAUD, Bearish
 GBPAUD, Bullish
 AUDNZD, Bullish
+```
+
+---
+
+### Core Drivers Summary:
+
+*   **USD Strength:** Backed by resilient US economic performance and higher relative terminal yields compared to European peers.
+*   **GBP Resilience:** Bank of England (BoE) maintains a slower rate-cutting pace relative to ECB and RBNZ, keeping Sterling supported on cross-pairs.
+*   **EUR & NZD Weakness:** Aggressive dovish pivots and economic headwinds from both the ECB (weak growth in Germany/Eurozone) and the RBNZ (rapid rate cuts) put medium-term downside pressure on these currencies.
+*   **JPY Carry Trade Dynamic:** Despite Bank of Japan (BoJ) normalization attempts, substantial positive yield differentials against funding JPY maintain medium-term upward bias on key JPY pairs.
+*   **AUD > NZD Divergence:** Reserve Bank of Australia (RBA) maintains a comparatively hawkish stance vs. the aggressive cutting cycle of the RBNZ, favoring `AUDNZD` upside.
